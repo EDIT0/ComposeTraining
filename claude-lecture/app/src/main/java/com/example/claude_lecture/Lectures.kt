@@ -8,6 +8,8 @@ import com.example.claude_lecture.lecture02.Lecture02AssignmentScreen
 import com.example.claude_lecture.lecture02.Lecture02Screen
 import com.example.claude_lecture.lecture03.Lecture03AssignmentScreen
 import com.example.claude_lecture.lecture03.Lecture03Screen
+import com.example.claude_lecture.lecture04.Lecture04AssignmentScreen
+import com.example.claude_lecture.lecture04.Lecture04Screen
 
 data class Lecture(
     val number: Int,
@@ -36,5 +38,11 @@ val lectures = listOf(
         title = "기본 컴포넌트와 Material 3",
         content = { modifier -> Lecture03Screen(modifier = modifier) },
         assignment = { modifier -> Lecture03AssignmentScreen(modifier = modifier) },
+    ),
+    Lecture(
+        number = 4,
+        title = "상태(State) 기초",
+        content = { modifier -> Lecture04Screen(modifier = modifier) },
+        assignment = { modifier -> Lecture04AssignmentScreen(modifier = modifier) },
     ),
 )
